@@ -23,3 +23,5 @@ there are 48 different car brand and 525 different car names for using car names
 
 we are done with data cleaning, feature engineering and encoding
 
+last_log 
+studied about it and found out that the data set is very small, causing the issue for car names like they appear less than 10 times for each one and droping it wont solve the problem either as it is an important factor therefore this model can't be trained very well.
